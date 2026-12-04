@@ -1,0 +1,11 @@
+{
+  "data": [{
+    "documentId": "jpw3j6x4y4llgybght5b0anl",
+    "slug": "home",
+    "page_template_code": "<DynamicBanner />\n<RecommendedProducts />",
+    "dataSources": [
+      {"api_mapping_url": "/api/material-centers?populate=*&locale=zh-CN", "reference_identity_symbol": "downloads", "type": "Collection"}
+    ],
+    "variables": {}
+  }]
+}

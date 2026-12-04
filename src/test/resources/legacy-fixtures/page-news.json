@@ -1,0 +1,12 @@
+{
+  "data": [{
+    "documentId": "pl8q2news7c3m5zhj9x4ab",
+    "slug": "news",
+    "page_template_code": "<NewsList />",
+    "dataSources": [
+      {"api_mapping_url": null, "reference_identity_symbol": "randomStart", "type": "MakeRandom"},
+      {"api_mapping_url": "/api/news-centers?filters[Type][$eq]=News&populate=*&sort[0]=createdAt:desc&pagination[page]=1&pagination[pageSize]=3&pagination[withCount]=false&locale=en", "reference_identity_symbol": "news", "type": "Collection"}
+    ],
+    "variables": {}
+  }]
+}

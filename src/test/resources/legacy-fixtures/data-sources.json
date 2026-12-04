@@ -1,0 +1,8 @@
+[
+  {"apiMappingUrl": "/api/material-centers?populate=*&locale=zh-CN", "referenceIdentitySymbol": "downloads", "type": "Collection"},
+  {"apiMappingUrl": "/api/news-centers?filters[Type][$eq]=News&populate=*&sort[0]=createdAt:desc&pagination[page]=1&pagination[pageSize]=3&pagination[withCount]=false&locale=zh-CN", "referenceIdentitySymbol": "news", "type": "Collection"},
+  {"apiMappingUrl": "/api/news-centers?locale=zh-CN&filters[documentId][$eq]=${id}", "referenceIdentitySymbol": "current", "type": "Collection"},
+  {"apiMappingUrl": null, "referenceIdentitySymbol": "randomStart", "type": "MakeRandom"},
+  {"apiMappingUrl": "/api/news-centers?populate=*&sort=createdAt:desc&pagination[start]=${randomStart}&pagination[limit]=10&locale=zh-CN", "referenceIdentitySymbol": "relatedNews", "type": "Collection"},
+  {"apiMappingUrl": "/api/image-galleries?populate=*&filters[Category][$eq][0]=Device&locale=en", "referenceIdentitySymbol": "result", "type": "Collection"}
+]
