@@ -8,6 +8,9 @@ than forked.
 
 Java 17 · Micronaut 4.9 · Liquid templates · no frontend build step.
 
+[![CI](https://github.com/McKayDai-MKD/site-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/McKayDai-MKD/site-engine/actions/workflows/ci.yml)
+
+
 ---
 
 ## The problem it solves
