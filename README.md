@@ -25,17 +25,16 @@ it and renders. Adding a site means adding a CMS entry, not a repository.
 
 ## How it works
 
-```
-   CMS (Strapi, content-api)
-        │  collections, components, site config, redirects
-        ▼
-   DataSource layer ── caches responses, resolves relations, normalises shapes
-        │
-        ▼
-   Renderer ── jsoup parses the page shell, Liquid (liqp) fills the components
-        │
-        ▼
-   Response ── HTML + JSON-LD + sitemap.xml + robots.txt + llms.txt, ETag, gzip
+```mermaid
+flowchart TD
+    A["Strapi content-api<br/>collections · components · site config · redirects"] --> B["DataSource layer<br/>filters · relation resolution · per-site overrides"]
+    B <--> C["Cache<br/>in-memory | Redis (Lettuce)"]
+    B --> D["Renderer<br/>jsoup parses the shell → liqp fills Liquid"]
+    E["Host header"] --> F["Site registry<br/>resolves site from request"]
+    F --> B
+    F --> D
+    D --> G["Response<br/>HTML · JSON-LD · sitemap.xml · robots.txt · llms.txt<br/>ETag · gzip"]
+    H["Static files"] --> G
 ```
 
 Everything that would normally be a hard-coded block — the product grid, the FAQ, the
