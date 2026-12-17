@@ -63,7 +63,8 @@ mvn package              # builds target/site-engine-0.1.0.jar
 java -jar target/site-engine-0.1.0.jar
 ```
 
-To serve a real site you need a Strapi instance exposing the expected collections, plus:
+To serve a real site you need a Strapi instance exposing the expected collections (listed in
+[docs/CMS-CONTRACT.md](docs/CMS-CONTRACT.md)), plus:
 
 ```properties
 cms.base-url=https://your-cms.example.com
